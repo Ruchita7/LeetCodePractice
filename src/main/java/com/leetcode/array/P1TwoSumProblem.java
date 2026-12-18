@@ -46,8 +46,15 @@ The sum of nums[0] and nums[1] is 3 + 3 = 6, which equals the target. Therefore,
  */
 public class P1TwoSumProblem {
 
+    /*
+     Logic: one pass with a map of value -> index.
+     For each nums[i], check whether (target - nums[i]) was already seen.
+     If yes, return both indices. Otherwise store nums[i].
+     Checking before storing means the same element is never used twice.
+     Time O(n), space O(n).
+     */
     public int[] twoSum(int[] nums, int target) {
-        Map<Integer,Integer> numMap = new HashMap<Integer,Integer>();
+        Map<Integer,Integer> numMap = new HashMap<>();
         int[] sum = new int[2];
         for(int i=0;i<nums.length;i++) {
 

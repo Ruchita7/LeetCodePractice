@@ -30,7 +30,12 @@ Constraints:
 
 public class P121BuySellStock {
 
-    //Check cases where stocks are equal
+    /*
+     Logic: sliding window with a buy pointer l (lowest price so far) and a sell pointer r.
+     - If prices[r] < prices[l], a cheaper buy day is found, so move l = r.
+     - Otherwise (including equal prices) update the best profit with prices[r] - prices[l].
+     Time O(n), space O(1).
+     */
     public int maxProfit(int[] prices) {
         int l=0;
         int maxP=0;

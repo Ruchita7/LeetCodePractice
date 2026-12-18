@@ -1,43 +1,50 @@
 package com.leetcode.array;
 
 /*
-Given an integer array nums, return true if any value appears at least twice in the array, and return false if every element is distinct.
+Given an integer array nums, return an array answer such that answer[i] is equal to the product
+of all the elements of nums except nums[i].
 
+The product of any prefix or suffix of nums is guaranteed to fit in a 32-bit integer.
 
+You must write an algorithm that runs in O(n) time and without using the division operation.
 
 Example 1:
 
-Input: nums = [1,2,3,1]
-
-Output: true
-
-Explanation:
-
-The element 1 occurs at the indices 0 and 3.
+Input: nums = [1,2,3,4]
+Output: [24,12,8,6]
 
 Example 2:
 
-Input: nums = [1,2,3,4]
-
-Output: false
-
-Explanation:
-
-All elements are distinct.
-
-Example 3:
-
-Input: nums = [1,1,1,3,3,4,3,2,4,2]
-
-Output: true
-
-
+Input: nums = [-1,1,0,-3,3]
+Output: [0,0,9,0,0]
 
 Constraints:
 
-1 <= nums.length <= 105
--109 <= nums[i] <= 109
+2 <= nums.length <= 10^5
+-30 <= nums[i] <= 30
  */
 public class P238ProductOfArrayExceptSelf {
 
+    /*
+     Logic: two passes, no division.
+     - Pass 1 (left to right): product[i] = product of everything before i (prefix).
+     - Pass 2 (right to left): multiply product[i] by the product of everything after i (suffix).
+     Time O(n), extra space O(1) apart from the output array.
+     */
+    public int[] productExceptSelf(int[] nums) {
+        int[] product = new int[nums.length];
+        int prefix =1;
+        int suffix=1;
+        int n = nums.length;
+        for(int i=0;i<n;i++) {
+            product[i]=prefix;
+            prefix *= nums[i];
+        }
+        for(int j=n-1;j>=0;j--) {
+            product[j]*=suffix;
+            suffix *= nums[j];
+        }
+        return product;
+    }
 }
+

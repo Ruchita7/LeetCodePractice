@@ -43,11 +43,18 @@ Constraints:
  */
 public class P217ContainsDuplicates {
 
+    /*
+     Logic: add each number to a HashSet. Set.add returns false if the value is already
+     present, so the first duplicate ends the loop early.
+     Time O(n), space O(n).
+     */
     public boolean containsDuplicate(int[] nums) {
-        Set<Integer> numSet = new HashSet<Integer>();
-        for(int i=0;i<nums.length;i++) {
-            numSet.add(nums[i]);
+        Set<Integer> numSet = new HashSet<>();
+        for (int num : nums) {
+            if (!numSet.add(num)) {
+                return true;
+            }
         }
-        return numSet.size()!=nums.length;
+        return false;
     }
 }
