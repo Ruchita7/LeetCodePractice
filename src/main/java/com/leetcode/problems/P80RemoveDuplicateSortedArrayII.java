@@ -1,4 +1,4 @@
-package com.leetcode.array;
+package com.leetcode.problems;
 
 /*
 LeetCode 80. Remove Duplicates from Sorted Array II (Medium)

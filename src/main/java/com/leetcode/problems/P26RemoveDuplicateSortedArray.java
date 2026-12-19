@@ -1,4 +1,4 @@
-package com.leetcode.array;
+package com.leetcode.problems;
 
 /*
 You are given an integer array nums sorted in non-decreasing order. Let k be the number of distinct elements in nums.

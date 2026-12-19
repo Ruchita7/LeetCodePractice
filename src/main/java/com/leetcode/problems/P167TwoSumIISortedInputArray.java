@@ -1,4 +1,4 @@
-package com.leetcode.array;
+package com.leetcode.problems;
 
 /*
 You are given a 1-indexed array of integers numbers that is already sorted in non-decreasing order.

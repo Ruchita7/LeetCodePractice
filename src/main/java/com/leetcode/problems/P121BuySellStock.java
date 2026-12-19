@@ -1,4 +1,4 @@
-package com.leetcode.array;
+package com.leetcode.problems;
 
 /*
 You are given an array prices where prices[i] is the price of a given stock on the ith day.

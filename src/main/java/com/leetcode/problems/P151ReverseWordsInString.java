@@ -1,4 +1,4 @@
-package com.leetcode.array;
+package com.leetcode.problems;
 
 /*
 Given an input string s, reverse the order of the words.
