@@ -28,7 +28,7 @@ Follow up: Suppose there are lots of incoming s, say s1, s2, ..., sk where k >= 
 
 
  */
-public class L392IsSubsequence {
+public class P392IsSubsequence {
 
     public boolean isSubsequence(String s, String t) {
         int i=0;
