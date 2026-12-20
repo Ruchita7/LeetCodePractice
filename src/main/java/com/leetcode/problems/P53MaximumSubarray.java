@@ -33,7 +33,7 @@ Follow up: If you have figured out the O(n) solution, try coding another solutio
 
 public class P53MaximumSubarray {
 
-    // As soon as you find the negative running sum update the running sum to 0
+    // As soon as you find the negative running sum update the running sum to 0. Kadane's algorithm
         public int maxSubArray(int[] nums) {
             int maxSum =nums[0];
             int sum =0;

@@ -44,7 +44,7 @@ public class P49GroupAnagrams {
     // same freq strings
     public List<List<String>> groupAnagrams(String[] strs) {
         Map<String,List<String>> anagram = new HashMap<>();
-        List<String> result = new ArrayList<>();
+
 
         for(String s: strs) {
             int[] c = new int[26];
