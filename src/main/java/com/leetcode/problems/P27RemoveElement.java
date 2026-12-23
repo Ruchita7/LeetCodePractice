@@ -48,10 +48,10 @@ Constraints:
 0 <= nums[i] <= 50
 0 <= val <= 100
  */
-
+//https://www.youtube.com/watch?v=Pcd1ii9P9ZI
 public class P27RemoveElement {
 
-    //Swap non val number
+    //Put the non val number at val place and let non val also be at same place as we just want the size
     public int removeElement(int[] nums, int val) {
 
         int k = 0;

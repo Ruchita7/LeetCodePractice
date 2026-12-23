@@ -10,11 +10,11 @@ of nums must hold the result; what lies beyond k does not matter. Use O(1) extra
 Example: nums = [1,1,1,2,2,3]  ->  k = 5, nums = [1,1,2,2,3,_]
 Example: nums = [0,0,1,1,1,1,2,3,3]  ->  k = 7, nums = [0,0,1,1,2,3,3,_,_]
 
-Pattern: two pointers (read pointer i, write pointer k), in place.
  */
 public class P80RemoveDuplicateSortedArrayII {
 
     /*
+    Pattern: two pointers (read pointer i, write pointer k), in place.
      Logic (my solution): k is the write position, seenNo the current value, freq how many copies
      of it are kept so far.
      - Same value as seenNo: keep it only while freq < 2.

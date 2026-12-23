@@ -28,7 +28,7 @@ Constraints:
 0 <= prices[i] <= 104
  */
 
-public class P121BuySellStock {
+public class P121BestTimeToBuySellStock {
 
     /*
      Logic: sliding window with a buy pointer l (lowest price so far) and a sell pointer r.

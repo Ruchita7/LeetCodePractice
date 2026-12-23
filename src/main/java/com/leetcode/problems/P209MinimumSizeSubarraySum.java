@@ -29,7 +29,7 @@ Constraints:
 
 Follow up: If you have figured out the O(n) solution, try coding another solution of which the time complexity is O(n log(n)).
  */
-public class P209MinimumSizeSubarray {
+public class P209MinimumSizeSubarraySum {
 
     /*Sliding window problem. Increment the left pointer as soon as the sum exceeds or equals target. Left and right
         pointer start the beginning
